@@ -40,7 +40,7 @@ for paraula in parau:
     print(f"{paraula}")
 # Exercici 5: Comptar paraules que comencen per una lletra
 # Donada la llista de paraules següent:
-paraules = ["casa", "arbre", "sol", "elefant", "lluna", "cotxe"]
+paraules = ["casa", "arbre", "sol", "elefant", "lluna", "cotxe"] 
 # Demana a l'usuari que introdueixi una lletra.
 # Compta quantes paraules de la llista comencen per aquesta lletra (sense diferenciar majúscules/minúscules).
 lletra = input("introdueix una lletra")
@@ -52,14 +52,29 @@ print(f"hi ha {contador} paraules que comencen per {lletra}")
 
 # Exercici 6: Mesures de tensió d'un sensor
 # Durant una prova s'han registrat les tensions següents (en volts):
-# tensions = [4.8, 5.0, 5.1, 4.9, 5.2]
+tensions = [4.8, 5.0, 5.1, 4.9, 5.2]
 # Fent servir un bucle for, calcula la tensió mitjana i imprimeix-la.
+contador = 0 
+total_tensions = 0 
+mitjana = 0
+for tensio in tensions:
+    total_tensions += tensio
+    contador += 1
+mitjana = float(total_tensions / contador)
+print(f'la mitjana de tensions es {mitjana}')
 
 # Exercici 7: Corrent en resistències
 # En un circuit s'aplica una tensió de 12 V a aquestes resistències:
-# resistencies = [100, 220, 470, 1000]
+resistencies = [100, 220, 470, 1000]
+voltatge = 12 
 # Fent servir la llei d'Ohm (I = V / R) i un bucle for, calcula i imprimeix
 # el corrent que circula per cada resistència, en ampers.
+numero = 0
+for resistencia in resistencies:
+    intensitat = voltatge / resistencia
+    numero += 1
+    print(f'corrent que pasa per la resistencia nuemro {numero} és {intensitat:.4f}A \n')
+
 
 # Exercici 8: Mostres que superen el llindar de soroll
 # Un receptor ha mesurat aquests nivells de soroll (en dBm):
