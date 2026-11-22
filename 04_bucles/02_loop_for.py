@@ -67,6 +67,8 @@ print("\nBucle for:")
 # Imprimeix tots els números parells del 2 al 20 (inclosos) fent servir un bucle for.
 # print("\nExercici 1:")
 
+
+
 # Exercici 2: Calcular la mitjana d'una llista
 # Donada la llista de números següent:
 # numeros = [10, 20, 30, 40, 50]

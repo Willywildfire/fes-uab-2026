@@ -20,20 +20,35 @@ print(f"{mitjana}")
 
 # Exercici 3: Buscar el màxim d'una llista
 # Donada la llista de números següent:
-# numeros = [15, 5, 25, 10, 20]
+numeros = [15, 5, 25, 10, 20]
 # Troba el número màxim de la llista fent servir un bucle for.
+num2 = numeros[0]
+for num in numeros :
+    if num > num2 :
+        num2 = num
 
 # Exercici 4: Filtrar cadenes per longitud
 # Donada la llista de paraules següent:
-# paraules = ["casa", "arbre", "sol", "elefant", "lluna"]
+
 # Crea una llista nova que contingui només les paraules amb més de 5 lletres
 # fent servir un bucle for i list comprehension.
+paraules = ["casa", "arbre", "sol", "elefant", "lluna"]
 
+parau = [paraula for paraula in paraules if len(paraula) >= 5]
+
+for paraula in parau:
+    print(f"{paraula}")
 # Exercici 5: Comptar paraules que comencen per una lletra
 # Donada la llista de paraules següent:
-# paraules = ["casa", "arbre", "sol", "elefant", "lluna", "cotxe"]
+paraules = ["casa", "arbre", "sol", "elefant", "lluna", "cotxe"]
 # Demana a l'usuari que introdueixi una lletra.
 # Compta quantes paraules de la llista comencen per aquesta lletra (sense diferenciar majúscules/minúscules).
+lletra = input("introdueix una lletra")
+contador = 0
+for paraula in paraules :
+    if paraula.startswith(lletra):
+        contador += 1 
+print(f"hi ha {contador} paraules que comencen per {lletra}")    
 
 # Exercici 6: Mesures de tensió d'un sensor
 # Durant una prova s'han registrat les tensions següents (en volts):
