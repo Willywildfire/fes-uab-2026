@@ -47,11 +47,11 @@ def nom_de_la_funcio(parametre1, parametre2, ...):
 # help(restar)
 
 # paràmetres per defecte
-# def multiplicar(a, b = 5):
-#   return a * b
+def multiplicar(a, b = 5):
+   return a * b
 
-# print(multiplicar(2))
-# print(multiplicar(2, 3))
+print(multiplicar(2))
+print(multiplicar(2, 3))
 
 # Arguments per posició
 # def descriure_persona(nom: str, edat: int, sexe: str):
