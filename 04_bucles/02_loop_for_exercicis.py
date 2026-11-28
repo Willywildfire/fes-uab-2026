@@ -78,9 +78,15 @@ for resistencia in resistencies:
 
 # Exercici 8: Mostres que superen el llindar de soroll
 # Un receptor ha mesurat aquests nivells de soroll (en dBm):
-# nivells_soroll = [-92, -85, -78, -95, -81, -88]
+ nivells_soroll = [-92, -85, -78, -95, -81, -88]
 # Compta, amb un bucle for, quantes mostres superen el llindar de -80 dBm
 # (és a dir, tenen un valor més gran que -80) i imprimeix el resultat.
+contador = 0 
+for nivell in nivells_soroll:
+    if nivell > -80:
+        contador += 1
+print(f' superen el llindar {contador}')
+
 
 # Exercici 9: Càlcul de la taxa d'error de bits
 # Compara els bits transmesos i rebuts:
