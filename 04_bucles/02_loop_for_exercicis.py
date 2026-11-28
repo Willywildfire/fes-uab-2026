@@ -78,7 +78,7 @@ for resistencia in resistencies:
 
 # Exercici 8: Mostres que superen el llindar de soroll
 # Un receptor ha mesurat aquests nivells de soroll (en dBm):
- nivells_soroll = [-92, -85, -78, -95, -81, -88]
+nivells_soroll = [-92, -85, -78, -95, -81, -88]
 # Compta, amb un bucle for, quantes mostres superen el llindar de -80 dBm
 # (és a dir, tenen un valor més gran que -80) i imprimeix el resultat.
 contador = 0 
@@ -90,13 +90,24 @@ print(f' superen el llindar {contador}')
 
 # Exercici 9: Càlcul de la taxa d'error de bits
 # Compara els bits transmesos i rebuts:
-# bits_transmesos = [1, 0, 1, 1, 0, 0, 1, 0]
-# bits_rebuts =     [1, 0, 0, 1, 0, 1, 1, 0]
+bits_transmesos = [1, 0, 1, 1, 0, 0, 1, 0]
+bits_rebuts =     [1, 0, 0, 1, 0, 1, 1, 0]
 # Fent servir un bucle for i els índexs de les llistes, compta quants bits
 # són diferents. Calcula i imprimeix la taxa d'error (bits diferents / total de bits).
-
+for bit_t in bits_transmesos:
+    for bit_r in bits_rebuts:
+        if bit_t != bit_r:
+            contador += 1
+print(f'numero de bits diferents {contador}')
 # Exercici 10: Període d'un senyal
 # Donades les freqüències següents, en hertzs:
-# frequencies = [50, 100, 500, 1000]
+frequencies = [50, 100, 500, 1000]
 # Fent servir un bucle for, calcula el període de cada senyal amb la fórmula
-# T = 1 / f i imprimeix cada freqüència amb el seu període en segons.
+periode = []
+i = 0
+for f in frequencies:
+    T = 1 / f 
+    periode.append(T)
+    i += 1
+for period in periode:
+    print(f'{period}\n')
